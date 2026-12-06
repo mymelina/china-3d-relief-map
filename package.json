@@ -1,0 +1,51 @@
+{
+  "name": "china-3d-relief-map",
+  "version": "1.0.0",
+  "description": "Interactive 3D topographic relief map of China built with Three.js, custom GLSL shaders, React 19, and historical dynasty atlas layers.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://mymelina.github.io/china-3d-relief-map/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mymelina/china-3d-relief-map.git"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "glsl",
+    "3d-map",
+    "topographic-map",
+    "terrain-visualization",
+    "dem",
+    "china",
+    "historical-atlas",
+    "react",
+    "typescript"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build",
+    "build:singlefile": "vite build --mode singlefile",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "tailwind-merge": "3.4.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.17",
+    "@types/node": "22.19.17",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "5.1.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "vite": "7.3.7",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}
