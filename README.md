@@ -23,6 +23,13 @@ An open-source, interactive **3D topographic relief map of China** rendered in r
 
 https://github.com/user-attachments/assets/4ba6e439-48d1-4d15-a116-94b7f4f4279e
 
+### Screenshots
+
+| | |
+| :---: | :---: |
+| ![China 3D Relief Overview](./docs/screenshots/preview-01.jpg) | ![China 3D Relief View 2](./docs/screenshots/preview-02.jpg) |
+| ![China 3D Relief View 3](./docs/screenshots/preview-03.jpg) | ![China 3D Relief View 4](./docs/screenshots/preview-04.jpg) |
+
 ### Key Features
 
 - **Real-Time 3D DEM Relief Rendering**: Decodes 16-bit elevation heightmaps (`(R * 256 + G) / 2 - 8000` m) directly in the browser with custom GLSL shaders for hypsometric tinting, hillshading, slope shading, and atmospheric depth (`src/lib/shaders.ts`, `src/lib/world.ts`).
